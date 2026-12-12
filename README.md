@@ -1,4 +1,4 @@
-# GLUCOSCAN — Avance de Proyecto Final 3
+# GLUCOSCAN — Proyecto Final
 
 Prototipo académico de portal educativo sobre diabetes. La entrega aplica HTML5 semántico y una hoja de estilos CSS común con diseño adaptable.
 
